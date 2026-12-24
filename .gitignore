@@ -1,2 +1,8 @@
+# Gradle local cache
 .gradle/
+# Gradle wrapper and distribution files
+gradle-8.7
+gradle/
+*.jar
+*.zip
 build/
